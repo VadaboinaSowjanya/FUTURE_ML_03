@@ -1,0 +1,23 @@
+Emily Davis
+
+Email: emily@gmail.com
+
+Professional Summary:
+Data Analyst with experience in reporting and dashboard creation.
+
+Skills:
+Python
+SQL
+Power BI
+Excel
+Data Analysis
+Statistics
+
+Projects:
+Sales Dashboard
+Customer Analytics
+
+Experience:
+Analyzed business datasets.
+Created reports using Power BI.
+Worked with SQL databases.

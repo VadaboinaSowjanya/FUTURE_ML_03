@@ -1,0 +1,26 @@
+Michael Brown
+
+Email: michael@gmail.com
+
+Professional Summary:
+Machine Learning Engineer with 4 years of experience in AI applications.
+
+Skills:
+Python
+SQL
+Machine Learning
+Deep Learning
+NLP
+TensorFlow
+Scikit-Learn
+Git
+Statistics
+
+Projects:
+Resume Screening System using NLP
+Customer Churn Prediction
+Sentiment Analysis using BERT
+
+Experience:
+Built machine learning models for business analytics.
+Worked extensively with TensorFlow and NLP solutions.
