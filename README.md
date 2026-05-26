@@ -1,4 +1,4 @@
-# 🤖 FUTURE_ML_03 – AI Resume Screening & Ranking System
+# 🤖 AI Resume Screening & Ranking System
 
 ### Future Interns Machine Learning Internship Project (FUTURE_ML_03)
 

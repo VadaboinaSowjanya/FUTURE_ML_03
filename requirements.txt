@@ -6,3 +6,5 @@ nltk
 spacy
 pdfplumber
 plotly
+PyPDF2
+matplotlib
